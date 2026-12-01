@@ -1,0 +1,12 @@
+# Tested together on Windows 11, Python 3.13.14, CUDA build of torch 2.11.0.
+# Install torch and torchvision from the PyTorch CUDA index first (see README.md).
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.24.0
+accelerate==1.12.0
+av==17.1.0
+opencv-python-headless
+pillow
+numpy
+huggingface_hub
+gradio

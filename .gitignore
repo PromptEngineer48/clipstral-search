@@ -1,0 +1,6 @@
+media/
+candidates*/
+reel_parts/
+index*/
+*.log
+__pycache__/

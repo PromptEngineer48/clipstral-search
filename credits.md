@@ -1,0 +1,74 @@
+# Media credits (Wikimedia Commons). Photos are unmodified Commons thumbnails; clips were trimmed and resized for the test reel.
+
+## Videos
+- c01: Sink swimming exercise during coronavirus.webm | Rhododendrites | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sink_swimming_exercise_during_coronavirus.webm
+- c02: Cat playing with a lizard.webm | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.webm
+- c03: The Sheik and his Persian Arab horses.webm | AsuhsWorld | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:The_Sheik_and_his_Persian_Arab_horses.webm
+- c05: 20130924 African penguins walking.webm | Vassia Atanassova - Spiritia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:20130924_African_penguins_walking.webm
+- c06: Bees on flowers.webm | J. M. Pearson | CC0 | https://commons.wikimedia.org/wiki/File:Bees_on_flowers.webm
+- c08: Aerial view of a green sea turtle (Chelonia mydas) swimming in the reef at Lady Musgrave Island, Queensland, Australia.webm | Adam Fish | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_green_sea_turtle_(Chelonia_mydas)_swimming_in_the_reef_at_Lady_Musgrave_Island,_Queensland,_Australia.webm
+- c09: Jellyfish in the Aquarium Genoa.ogg | Ofrommel | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Jellyfish_in_the_Aquarium_Genoa.ogg
+- c10: Waterfall in Huascarán National Park - Peru.webm | CorraleH | CC0 | https://commons.wikimedia.org/wiki/File:Waterfall_in_Huascar%C3%A1n_National_Park_-_Peru.webm
+- c11: Ocean surface waves 09.ogv | Mostafameraji | CC0 | https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv
+- c12: 007 Volcano eruption of Litli-Hrútur in Iceland in 2023 Video by Giles Laurent.webm | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm
+- c13: Snowing in Harbin 20220305.ogv | SD hehua | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Snowing_in_Harbin_20220305.ogv
+- c14: Hail thunderstorm in Romans-sur-Isère.webm | Eiku | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hail_thunderstorm_in_Romans-sur-Is%C3%A8re.webm
+- c15: Campfire.webm | Vijayanrajapuram | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Campfire.webm
+- c16: Steam train at station.webm | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Steam_train_at_station.webm
+- c17: Tula tram 81 2008-03 1205781060 Tula Tatra T3.webm | Artyom Svetlov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Tula_tram_81_2008-03_1205781060_Tula_Tatra_T3.webm
+- c18: Airplane landing batumi.webm | Vitaly Zdanevich | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Airplane_landing_batumi.webm
+- c19: Streichholzrakete (SSR-2, Steigflug).webm | Rhetos | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Streichholzrakete_(SSR-2,_Steigflug).webm
+- c20: Sail boats preparing to Launch at East Fremantle.webm | JamesBromberger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sail_boats_preparing_to_Launch_at_East_Fremantle.webm
+- c21: A military helicopter flying near the ABL in South Ossetia, Georgia. 2022.webm | VOA | Public domain | https://commons.wikimedia.org/wiki/File:A_military_helicopter_flying_near_the_ABL_in_South_Ossetia,_Georgia._2022.webm
+- c22: Zottegem - Grote Prijs Stad Zottegem, 19 augustus 2014 (C75B).ogv | Jérémy-Günther-Heinz Jähnick | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Zottegem_-_Grote_Prijs_Stad_Zottegem,_19_augustus_2014_(C75B).ogv
+- c23: Day of the Town (2017-09-09) - Skateboarding - 0022.webm | Zelio007 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm
+- c24: Surfing-1012624, Dingle Peninsula, Co. Kerry, Ireland.webm | Maoileann | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Surfing-1012624,_Dingle_Peninsula,_Co._Kerry,_Ireland.webm
+- c25: Rock Climbing.webm | Dong Hoon Jung | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rock_Climbing.webm
+- c26: A man playing with the Guitar in Northern Ghana 01.webm | Sir Amugi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_man_playing_with_the_Guitar_in_Northern_Ghana_01.webm
+- c27: Brian Silas playing piano during a concert in Bhopal 01.webm | Suyash Dwivedi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Brian_Silas_playing_piano_during_a_concert_in_Bhopal_01.webm
+- c28: De-la-cannette-a-la-marmite-realisatrice-ramadan-bine-wiki-loves-africa-cote-divoire-fan-club.webm | Ramadan0795 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:De-la-cannette-a-la-marmite-realisatrice-ramadan-bine-wiki-loves-africa-cote-divoire-fan-club.webm
+- c29: Moccamaster coffee maker.webm | Erik Pålsson; | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Moccamaster_coffee_maker.webm
+- c30: Smithy- steel forging (2).webm | Museum of Municipal Engineering; Sound recordist: Monika Widzicka, Photographer: Piotr Leszczyński, Video recordist: Pio | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Smithy-_steel_forging_(2).webm
+- c31: PotteryShaping.ogv | Raysonho @ Open Grid Scheduler / Scalable Grid Engine | CC0 | https://commons.wikimedia.org/wiki/File:PotteryShaping.ogv
+- c32: Air traffic in the Swiss night sky as seen from Oeschinensee Video by Giles Laurent.webm | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Air_traffic_in_the_Swiss_night_sky_as_seen_from_Oeschinensee_Video_by_Giles_Laurent.webm
+- c33: Timelapse clouds.ogv | No machine-readable author provided. Eclipse.sx assumed (based on copyright claims). | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Timelapse_clouds.ogv
+- c34: Wooden anthropomorphic robotic arm.webm | Giacomo Alessandroni | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Wooden_anthropomorphic_robotic_arm.webm
+- c35: VOD 20251113 163934 3D printing, Tomaszów Mazowiecki, Poland.ogv | WrS.tm.pl | Public domain | https://commons.wikimedia.org/wiki/File:VOD_20251113_163934_3D_printing,_Tomasz%C3%B3w_Mazowiecki,_Poland.ogv
+
+## Photos
+- c00: Running dog at the beach.jpg | JurgenNL | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Running_dog_at_the_beach.jpg
+- c01: Regent's Canal swimming dog 1067.jpg | ClemRutter | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Regent%27s_Canal_swimming_dog_1067.jpg
+- c02: Cat playing with a lizard.jpg | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg
+- c03: Gansu Museum 2007 257.jpg | G41rn8 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gansu_Museum_2007_257.jpg
+- c04: Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour,_Bolaven_Plateau,_Laos.jpg
+- c05: King Penguins walking along at Kelly Tarlton's.jpg | Pseudopanax at English Wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:King_Penguins_walking_along_at_Kelly_Tarlton%27s.jpg
+- c06: Halictus bee on flower-2.jpg | Alvesgaspar | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Halictus_bee_on_flower-2.jpg
+- c07: Common brimstone butterfly (Gonepteryx rhamni) male.jpg | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Common_brimstone_butterfly_(Gonepteryx_rhamni)_male.jpg
+- c08: Coral reef fish swim above the coral slope.jpg | jadhav vikram | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coral_reef_fish_swim_above_the_coral_slope.jpg
+- c09: Lion's mane jellyfish in Gullmarn fjord at Sämstad 8.jpg | W.carter | CC0 | https://commons.wikimedia.org/wiki/File:Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_8.jpg
+- c10: Phu Sang Waterfall 01.jpg | Khunkay | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Phu_Sang_Waterfall_01.jpg
+- c11: Porto Covo July 2011-6.jpg | Alvesgaspar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Porto_Covo_July_2011-6.jpg
+- c12: Stromboli Eruption.jpg | Wolfgang Beyer | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Stromboli_Eruption.jpg
+- c13: Snow Scene at Shipka Pass 1.JPG | Psy guy | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Snow_Scene_at_Shipka_Pass_1.JPG
+- c14: Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg | Maxime Raynal from France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg
+- c15: Campfire and sparks in Anttoora 3.jpg | kallerna | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_3.jpg
+- c16: Steam locomotive gear (JŽ 06-018; Slovenia).jpg | Petar Milošević | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg
+- c17: Princes Street tram stop, Edinburgh.jpg | M J Richardson | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Princes_Street_tram_stop,_Edinburgh.jpg
+- c18: 033 Saddle-billed stork landing in the Serengeti National Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:033_Saddle-billed_stork_landing_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
+- c19: First NASA ISINGLASS rocket launch.jpg | NASA | Public domain | https://commons.wikimedia.org/wiki/File:First_NASA_ISINGLASS_rocket_launch.jpg
+- c20: Zöbigker Hafen, Cospudener See, Markkleeberg, 1709102012, ako.jpg | Ansgar Koreng | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Z%C3%B6bigker_Hafen,_Cospudener_See,_Markkleeberg,_1709102012,_ako.jpg
+- c21: Helicopter, Museum of Army Flying - geograph.org.uk - 1714896.jpg | Trish Steel | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Helicopter,_Museum_of_Army_Flying_-_geograph.org.uk_-_1714896.jpg
+- c22: 20180929 UCI Road World Championships Innsbruck Women Elite Road Race Charlotte Becker 850 7872.jpg | Granada | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:20180929_UCI_Road_World_Championships_Innsbruck_Women_Elite_Road_Race_Charlotte_Becker_850_7872.jpg
+- c23: Zawody w skateboardingu Street of Mediateka, Zagłębiowska Mediateka, ulica Kościelna, Sosnowiec, 22 czerwca 2024 01.jpg | Krzysztof Popławski | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Zawody_w_skateboardingu_Street_of_Mediateka,_Zag%C5%82%C4%99biowska_Mediateka,_ulica_Ko%C5%9Bcielna,_Sosnowiec,_22_czerwca_2024_01.jpg
+- c24: La horde - Surfers riding a wave in Paea, Tahiti.jpg | Brigittebourger Brigitte Bourger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:La_horde_-_Surfers_riding_a_wave_in_Paea,_Tahiti.jpg
+- c25: 189 Rock hyrax climbing a tree in Damaraland Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:189_Rock_hyrax_climbing_a_tree_in_Damaraland_Photo_by_Giles_Laurent.jpg
+- c26: Man playing an acoustic brazilian guitar (Violão) on Marco Zero Square, Refice, Pernambuco, Brazil.jpg | Wilfredor | CC0 | https://commons.wikimedia.org/wiki/File:Man_playing_an_acoustic_brazilian_guitar_(Viol%C3%A3o)_on_Marco_Zero_Square,_Refice,_Pernambuco,_Brazil.jpg
+- c27: Piano Playing by Sharana Sree.jpg | ImTHOP | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Piano_Playing_by_Sharana_Sree.jpg
+- c28: 020210818 132313 Copper cookware, early 20th century, manor house kitchen, Galicia, Poland.jpg | Silar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:020210818_132313_Copper_cookware,_early_20th_century,_manor_house_kitchen,_Galicia,_Poland.jpg
+- c29: Palestinian women grinding coffee beans.jpg | Keystone View Company | Public domain | https://commons.wikimedia.org/wiki/File:Palestinian_women_grinding_coffee_beans.jpg
+- c30: 3 tourist helping artist blacksmith in finland.JPG | Wasapl | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:3_tourist_helping_artist_blacksmith_in_finland.JPG
+- c31: Pottery at the Chokhi Dhani Resort Panchkula 25.jpg | Kritzolina | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pottery_at_the_Chokhi_Dhani_Resort_Panchkula_25.jpg
+- c32: Car light trails at night (Unsplash).jpg | Brian Hurh decim | CC0 | https://commons.wikimedia.org/wiki/File:Car_light_trails_at_night_(Unsplash).jpg
+- c33: Timelapse Clouds over Towers of the Virgin August 2021 (51360627179).jpg | ZionNPS | Public domain | https://commons.wikimedia.org/wiki/File:Timelapse_Clouds_over_Towers_of_the_Virgin_August_2021_(51360627179).jpg
+- c34: STS-114 Steve Robinson on Canadarm2.jpg | NASA | Public domain | https://commons.wikimedia.org/wiki/File:STS-114_Steve_Robinson_on_Canadarm2.jpg
+- c35: 3D Printing.jpg | MukhtaromST | CC0 | https://commons.wikimedia.org/wiki/File:3D_Printing.jpg

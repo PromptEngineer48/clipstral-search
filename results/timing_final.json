@@ -1,0 +1,109 @@
+{
+ "note": "Clipstral rows are parsed from results/round2_run.log: that process was stopped later, during SigLIP2, before it wrote JSON. SigLIP2 rows come from results/timing_siglip2.json.",
+ "rows": {
+  "clipstral-448px-16f": {
+   "total": 95.6,
+   "decode": 11.2,
+   "preprocess": 11.5,
+   "encode": 72.9,
+   "peak_vram_gb": 2.8,
+   "p50": 15.4,
+   "runs": [
+    95.5,
+    95.6,
+    96.6
+   ]
+  },
+  "clipstral-336px-16f": {
+   "total": 59.3,
+   "decode": 11.0,
+   "preprocess": 9.7,
+   "encode": 38.6,
+   "peak_vram_gb": 2.7,
+   "p50": 15.5,
+   "runs": [
+    59.3,
+    59.6,
+    59.0
+   ]
+  },
+  "clipstral-224px-16f": {
+   "total": 37.2,
+   "decode": 11.2,
+   "preprocess": 8.1,
+   "encode": 17.9,
+   "peak_vram_gb": 2.6,
+   "p50": 15.9,
+   "runs": [
+    37.3,
+    37.2,
+    37.0
+   ]
+  },
+  "clipstral-448px-8f": {
+   "total": 44.0,
+   "decode": 6.0,
+   "preprocess": 4.4,
+   "encode": 33.5,
+   "peak_vram_gb": 2.6,
+   "p50": 15.7,
+   "runs": [
+    43.8,
+    44.2,
+    44.0
+   ]
+  },
+  "clipstral-448px-4f": {
+   "total": 22.9,
+   "decode": 3.9,
+   "preprocess": 2.2,
+   "encode": 16.9,
+   "peak_vram_gb": 2.6,
+   "p50": 15.8,
+   "runs": [
+    22.9,
+    23.0,
+    22.8
+   ]
+  },
+  "clipstral-448px-1f": {
+   "total": 8.4,
+   "decode": 2.8,
+   "preprocess": 0.6,
+   "encode": 5.0,
+   "peak_vram_gb": 2.5,
+   "p50": 14.8,
+   "runs": [
+    8.4,
+    8.4,
+    8.4
+   ]
+  },
+  "siglip2-so400m-384px-16f-mean": {
+   "total": 112.99554090001038,
+   "decode": 12.223238599995966,
+   "preprocess": 9.104189899939229,
+   "encode": 91.6449420000281,
+   "peak_vram_gb": 2.63023104,
+   "p50": 18.902199997683056,
+   "runs": [
+    112.8815001000039,
+    112.99554090001038,
+    113.10312759999943
+   ]
+  },
+  "siglip2-so400m-384px-8f-mean": {
+   "total": 56.84996669999964,
+   "decode": 6.57745640000212,
+   "preprocess": 4.299060000063037,
+   "encode": 45.96088980000059,
+   "peak_vram_gb": 2.467439616,
+   "p50": 19.453300003078766,
+   "runs": [
+    56.84996669999964,
+    56.77161359999445,
+    56.971266799999285
+   ]
+  }
+ }
+}

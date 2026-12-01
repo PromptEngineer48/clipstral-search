@@ -1,0 +1,227 @@
+{
+ "note": "Written from contact sheets of the clips before any model was run on them. 'direct' names the subject; 'hard' paraphrases, asks for an action or a detail, or must separate look-alike clips.",
+ "queries": {
+  "c01": [
+   "a dog in a sink full of water",
+   "a small white curly pet being held while it paddles toward a treat"
+  ],
+  "c02": [
+   "a cat playing with a lizard",
+   "a hunter pawing at a small reptile next to a blue wall"
+  ],
+  "c03": [
+   "people riding horses in the desert",
+   "two distant riders galloping across sand seen from above"
+  ],
+  "c05": [
+   "penguins walking on sand",
+   "small black and white birds waddling toward the camera"
+  ],
+  "c06": [
+   "bees on purple flowers",
+   "an insect collecting pollen from daisy-like blossoms"
+  ],
+  "c08": [
+   "turquoise water over a reef seen from the air",
+   "a drone view looking straight down at shallow tropical sea floor"
+  ],
+  "c09": [
+   "jellyfish swimming in an aquarium",
+   "pink creatures with long trailing tentacles drifting in deep blue"
+  ],
+  "c10": [
+   "a waterfall over rocks",
+   "white foaming water rushing down a narrow rocky stream"
+  ],
+  "c11": [
+   "the sea seen through a window railing",
+   "calm blue water framed by dark metal bars"
+  ],
+  "c12": [
+   "lava boiling in a volcano crater",
+   "glowing molten rock bubbling with smoke around it, filmed from above"
+  ],
+  "c13": [
+   "snow falling on city buildings seen from a window",
+   "an indoor view of apartment blocks on a grey wintry day"
+  ],
+  "c14": [
+   "hail pouring down on the ground",
+   "a violent storm throwing white ice pellets"
+  ],
+  "c15": [
+   "a large group sitting in a circle around a bonfire",
+   "many people in blue seated outdoors around a fire at dusk"
+  ],
+  "c16": [
+   "a steam locomotive at a station",
+   "black and white footage of huge spoked metal wheels and clouds of steam"
+  ],
+  "c17": [
+   "a blue and white tram on its tracks",
+   "an electric public transport car with overhead wires passing by"
+  ],
+  "c18": [
+   "view from an airplane window while landing",
+   "an aircraft engine in view as a coastal city and runway approach"
+  ],
+  "c19": [
+   "launching a tiny matchstick rocket",
+   "a homemade miniature projectile fired by hand against a white wall with slow motion captions"
+  ],
+  "c20": [
+   "small sailing boats on a beach by a marina",
+   "dinghies being rigged on the shore before going out on the water"
+  ],
+  "c21": [
+   "a helicopter flying in the sky",
+   "a distant military aircraft with a rotor passing behind tree branches"
+  ],
+  "c22": [
+   "a bicycle race on a town street",
+   "a pack of riders in bright jerseys sprinting past spectators"
+  ],
+  "c23": [
+   "skateboarding on ramps at a street festival",
+   "someone doing a board trick while a crowd watches in the city"
+  ],
+  "c24": [
+   "a surfer riding a wave",
+   "a lone person in a wetsuit standing on a board in the ocean"
+  ],
+  "c25": [
+   "rock climbers on a cliff",
+   "people with helmets and ropes going up a steep stone slope"
+  ],
+  "c26": [
+   "a man playing an acoustic guitar",
+   "a street musician strumming and singing while seated"
+  ],
+  "c27": [
+   "a pianist performing at a concert",
+   "black and white picture of a person at a grand piano with Hindi lettering"
+  ],
+  "c28": [
+   "food cooking in a large pot over a fire",
+   "a craftsman filing the edge of a metal cooking pot"
+  ],
+  "c29": [
+   "a drip coffee machine on a kitchen counter",
+   "a yellow appliance slowly filling a glass jug"
+  ],
+  "c30": [
+   "a blacksmith hammering hot steel on an anvil",
+   "a glowing orange metal bar being bent into shape"
+  ],
+  "c31": [
+   "shaping clay on a pottery wheel",
+   "wet hands forming a grey spinning plate beside a green bowl"
+  ],
+  "c32": [
+   "the Milky Way over mountains at night",
+   "a starry sky timelapse above dark alpine peaks"
+  ],
+  "c33": [
+   "timelapse of clouds moving over a field at dusk",
+   "overcast sky rushing past a tall mast as lights come on in the evening"
+  ],
+  "c34": [
+   "a wooden robotic arm moved by hand",
+   "a homemade hydraulic toy with syringes and tubes on a tiled floor"
+  ],
+  "c35": [
+   "a 3D printer at work",
+   "a small desktop machine fed by spools of red and green filament in front of shelves"
+  ]
+ },
+ "multilingual": [
+  {
+   "lang": "fr",
+   "text": "un chat qui joue avec un lézard",
+   "target": "c02"
+  },
+  {
+   "lang": "hi",
+   "text": "पानी में तैरता हुआ कुत्ता",
+   "target": "c01"
+  },
+  {
+   "lang": "es",
+   "text": "lava hirviendo en el cráter de un volcán",
+   "target": "c12"
+  },
+  {
+   "lang": "de",
+   "text": "ein Schmied hämmert glühendes Eisen auf einem Amboss",
+   "target": "c30"
+  },
+  {
+   "lang": "ja",
+   "text": "水族館で泳ぐクラゲ",
+   "target": "c09"
+  },
+  {
+   "lang": "ar",
+   "text": "متسلقو الصخور على منحدر",
+   "target": "c25"
+  },
+  {
+   "lang": "pt",
+   "text": "pinguins andando na areia",
+   "target": "c05"
+  },
+  {
+   "lang": "zh",
+   "text": "在陶轮上捏黏土",
+   "target": "c31"
+  },
+  {
+   "lang": "ru",
+   "text": "паровоз на станции",
+   "target": "c16"
+  },
+  {
+   "lang": "it",
+   "text": "un surfista che cavalca un'onda",
+   "target": "c24"
+  }
+ ],
+ "images": {
+  "img_c00": "a small black dog running on a sandy beach with city towers behind",
+  "img_c01": "a wet yellow labrador climbing out of the water onto stone",
+  "img_c02": "a cat touching a lizard in front of a rough blue wall",
+  "img_c03": "a green bronze statue of a prancing horse in a museum",
+  "img_c04": "an elephant wading through a river",
+  "img_c05": "tall penguins with orange neck patches walking on snow",
+  "img_c06": "a bee on a big orange flower",
+  "img_c07": "a pale green leaf-shaped butterfly feeding on a purple flower",
+  "img_c08": "a coral reef surrounded by many small orange fish",
+  "img_c09": "an orange jellyfish with fine hair-like tentacles in dark water",
+  "img_c10": "a shirtless person standing under a falling curtain of water",
+  "img_c11": "a lone swimmer facing green ocean waves seen from above",
+  "img_c12": "red fountain of lava erupting at night",
+  "img_c13": "trees covered in white frost and snow",
+  "img_c14": "forks of lightning over a pier at night",
+  "img_c15": "swirling orange sparks against a black background",
+  "img_c16": "close-up of old locomotive wheels with white steam",
+  "img_c17": "a tram stop on a grey city street",
+  "img_c18": "a large black and white bird with a red beak landing on dry grass",
+  "img_c19": "a bright streak of light from a rocket launching into the night sky",
+  "img_c20": "many masts in a calm harbour at sunset",
+  "img_c21": "a military helicopter parked on grass",
+  "img_c22": "a cyclist racing downhill with a blurred background",
+  "img_c23": "a skater in a black shirt doing a trick on a ledge",
+  "img_c24": "several surfers riding the same big blue wave",
+  "img_c25": "a small furry animal balancing on thin branches",
+  "img_c26": "black and white close-up of a hand on a metal resonator guitar",
+  "img_c27": "a woman in a red dotted dress playing a piano",
+  "img_c28": "brass and copper pans displayed in a glass case",
+  "img_c29": "two women in headscarves grinding something with a stone mortar, old photograph",
+  "img_c30": "a blacksmith at an anvil in a dim workshop with people helping to hammer",
+  "img_c31": "hands shaping a brown clay pot on a wheel",
+  "img_c32": "car light trails through a city at night",
+  "img_c33": "a desert valley with red cliffs under cloudy sky",
+  "img_c34": "an astronaut on a long white robotic arm above Earth",
+  "img_c35": "a 3D printer making a blue object"
+ }
+}
